@@ -8,5 +8,12 @@
 - 自動儲存於目前瀏覽器（localStorage），不會跨裝置同步。可匯出 JSON 備份、匯入至其他裝置。
 - 公開網站原始碼內含出發日期及預設行程，不包含私人票號與附件。含私人資料的備份勿公開。
 
+## Google Maps 地圖與導航
+
+- 每日行程提供可編輯的起點、終點、交通方式及沿途景點，並可直接開啟 Google Maps 分段導航。
+- 個別行程可編輯地圖地點及是否納入當日路線，並可直接開啟個別景點 Google Maps。
+- 「設定內嵌地圖」可填入啟用 Maps Embed API 的網站限制金鑰，在行程內顯示 Google 地圖。不填金鑰，仍可免費使用 Google Maps 外部連結。
+- 金鑰只儲存於目前瀏覽器，不會包含於匯出的行程 JSON。請限制金鑰的網站來源及 API，並在出發前確認實際路線。
+
 ## GitHub Pages
 Settings → Pages → Deploy from a branch → main / (root) → Save。

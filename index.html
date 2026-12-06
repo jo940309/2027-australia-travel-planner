@@ -1,0 +1,1591 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f3eb"><title>2027澳洲行</title>
+<style>
+:root{--paper:#f7f5ee;--ink:#26392f;--muted:#747b6e;--green:#456653;--cream:#fffdf7;--line:#deded0;--terra:#ac735a;--soft:#e7ece0;--shadow:0 8px 30px #2e41200a}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:15px;line-height:1.65}button,input,textarea,select{font:inherit}button,a{touch-action:manipulation}button{cursor:pointer;border:1px solid var(--line);border-radius:9px;background:var(--cream);color:var(--ink);padding:9px 14px;transition:.15s}button:hover{border-color:var(--green);background:var(--soft)}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:3px}.primary{background:var(--green);color:#fff;border-color:var(--green)}.primary:hover{background:#365642;color:white}.danger{color:#a34835}.small{padding:5px 9px;font-size:13px}.ghost{background:transparent;border-color:transparent}.icon{font-size:17px;line-height:1}.layout{display:grid;grid-template-columns:238px minmax(0,1fr);min-height:100vh}.sidebar{border-right:1px solid var(--line);background:#eeefe5;position:sticky;top:0;height:100vh;padding:30px 20px;display:flex;flex-direction:column;gap:26px}.brand{font-family:Georgia,"Noto Serif TC",serif;font-size:27px;letter-spacing:3px;font-weight:600;line-height:1.2}.eyebrow{text-transform:uppercase;letter-spacing:2.5px;font-size:11px;font-weight:700;color:var(--muted)}.sidebar .eyebrow{margin-top:6px}.nav{display:grid;gap:5px}.nav button{text-align:left;border:0;background:transparent;display:flex;align-items:center;gap:11px;padding:11px 12px;color:#596657}.nav button.active{background:#dbe4d4;color:#284532;font-weight:bold}.sidebar-bottom{margin-top:auto;font-size:12px;color:var(--muted)}.sidebar-bottom strong{display:block;color:var(--ink)}main{max-width:1340px;padding:30px 40px 60px;width:100%;margin:auto;min-width:0}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px}.top .actions{display:flex;gap:8px;flex-wrap:wrap}.saved{font-size:12px;color:var(--muted)}.hero{background:#dce5d7;border-radius:14px;overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr;min-height:246px;position:relative;box-shadow:var(--shadow)}.hero-copy{padding:34px;z-index:1}.hero h1{font-family:Georgia,"Noto Serif TC","PMingLiU",serif;font-size:clamp(30px,4vw,46px);line-height:1.3;margin:10px 0 7px;letter-spacing:3px;font-weight:500}.hero p{color:#536552;margin:0 0 18px}.hero-art{min-height:220px;display:flex;align-items:stretch;justify-content:center;overflow:hidden;background:#cddccc}.hero-art svg{width:100%;height:100%;object-fit:cover;min-height:220px}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{border:1px solid #aebfa9;border-radius:30px;padding:4px 11px;font-size:12px;color:#3a5843;display:inline-block;background:#eff3e9a2}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0 28px}.stat,.card{background:var(--cream);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}.stat{padding:16px 18px}.stat strong{font-family:Georgia,serif;font-size:25px;display:block;line-height:1.2;margin:7px 0 3px}.stat span{font-size:12px;color:var(--muted)}.heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0}.heading h2{font-family:Georgia,"Noto Serif TC",serif;font-size:26px;font-weight:500;margin:0;letter-spacing:1px}.heading p{margin:3px 0;color:var(--muted);font-size:13px}.tripgrid{display:grid;grid-template-columns:205px minmax(0,1fr);gap:16px;align-items:start}.daylist{display:grid;gap:6px;max-height:660px;overflow:auto;padding-right:4px}.day{display:flex;gap:11px;align-items:center;text-align:left;width:100%;padding:10px 12px;background:transparent;border:1px solid transparent}.day.active{background:#e2eadc;border:1px solid #b7c7b0}.datebox{min-width:44px;text-align:center;color:#526a53;font-family:Georgia,serif;font-size:21px;line-height:1.1}.datebox small{display:block;font-family:sans-serif;font-size:11px;letter-spacing:1px}.day strong{font-size:14px;display:block;line-height:1.45}.day span{font-size:12px;color:var(--muted)}.detail{padding:24px}.detailheader{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}.detail h3{font-family:Georgia,"Noto Serif TC",serif;font-weight:500;font-size:26px;margin:5px 0}.subline{color:var(--muted);font-size:13px;display:flex;gap:15px;flex-wrap:wrap;margin:8px 0 20px}.period{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:700;color:#647a61;letter-spacing:1px;margin:20px 0 8px}.period:after{content:"";height:1px;background:var(--line);flex:1}.activity{display:grid;grid-template-columns:24px 62px minmax(0,1fr) auto;align-items:start;gap:8px;padding:10px 0;border-bottom:1px solid #eae9e1}.activity input,.checkrow input{width:18px;height:18px;accent-color:var(--green);margin-top:4px;cursor:pointer}.time{font-family:Georgia,serif;font-size:15px;color:var(--terra);padding-top:3px}.acttitle{font-size:15px;overflow-wrap:anywhere}.acttitle.done{text-decoration:line-through;color:var(--muted)}.note{white-space:pre-wrap;font-size:13px;color:var(--muted);overflow-wrap:anywhere}.rowactions{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.note-box{background:#f4efe4;border-radius:8px;padding:13px 15px;margin-top:20px;border-left:3px solid #b59572}.note-box strong{font-size:13px;color:#876344}.note-box p{margin:5px 0 0;font-size:13px;white-space:pre-wrap}.list{display:grid;gap:10px}.record{padding:17px 20px;display:flex;gap:15px;justify-content:space-between;align-items:start}.record h3{margin:2px 0;font-size:17px}.record p{margin:2px 0}.status{display:inline-block;border-radius:20px;background:var(--soft);color:var(--green);font-size:12px;padding:3px 9px}.status.pending{background:#f3e8d9;color:#956a3c}a{color:var(--green);text-underline-offset:3px}.checkrow{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:start;padding:14px 18px}.checkrow .done{text-decoration:line-through;color:var(--muted)}.moneygrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:15px}.tablewrap{overflow:auto}.table{border-collapse:collapse;width:100%;min-width:590px}.table th,.table td{padding:13px;text-align:left;border-bottom:1px solid var(--line)}.table th{font-size:12px;color:var(--muted);background:#f3f4eb}.table td:last-child{text-align:right}.table td:nth-child(n+2):nth-child(-n+5){font-variant-numeric:tabular-nums}.progress{height:8px;border-radius:8px;background:#e7e7dc;overflow:hidden;margin:12px 0}.progress div{height:100%;background:var(--green)}.empty{text-align:center;color:var(--muted);padding:32px 15px}.modal{border:1px solid var(--line);border-radius:15px;padding:0;width:min(560px,calc(100% - 28px));max-height:90vh;background:var(--cream);color:var(--ink);box-shadow:0 20px 80px #0003}.modal::backdrop{background:#25372d66}.modal-inner{padding:24px}.modal h2{font-family:Georgia,"Noto Serif TC",serif;margin:0 0 18px;font-weight:500}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:grid;gap:4px;font-size:13px;color:var(--muted)}.wide{grid-column:1/-1}.field input,.field textarea,.field select{width:100%;min-width:0;border:1px solid #cfd4c7;background:#fffef9;padding:10px;border-radius:8px;color:var(--ink)}.field textarea{min-height:90px;resize:vertical}.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:22px}.footer{margin-top:30px;text-align:center;font-family:Georgia,serif;color:var(--muted);font-size:12px;letter-spacing:1px}.warning{font-size:13px;margin-top:18px;color:var(--muted)}.toast{position:fixed;bottom:20px;right:20px;background:#334e3d;color:#fff;padding:12px 18px;border-radius:8px;z-index:5;box-shadow:var(--shadow);max-width:calc(100vw - 40px)}
+@media(max-width:1000px){.layout{grid-template-columns:190px minmax(0,1fr)}main{padding:25px 25px 45px}.sidebar{padding:25px 14px}.tripgrid{grid-template-columns:170px minmax(0,1fr)}.hero-copy{padding:24px}.stat{padding:12px}.activity{grid-template-columns:20px 45px minmax(0,1fr) auto}}
+@media(max-width:760px){.layout{display:block}.sidebar{position:static;height:auto;padding:16px 14px 8px;gap:12px;border-right:0;border-bottom:1px solid var(--line)}.brand{font-size:22px}.sidebar .eyebrow{margin-top:0}.nav{display:flex;overflow:auto;gap:5px;padding-bottom:5px}.nav button{flex:none;font-size:13px;padding:8px 12px;white-space:nowrap}.sidebar-bottom{display:none}main{padding:16px 14px 35px}.top{align-items:start;flex-wrap:wrap;margin-bottom:14px}.hero{grid-template-columns:1fr;min-height:0}.hero-copy{padding:24px}.hero-art{min-height:125px;max-height:170px}.hero-art svg{min-height:125px}.stats{grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0 20px}.tripgrid{display:block}.daylist{display:flex;overflow:auto;max-height:none;padding:0 0 8px;margin-bottom:12px}.day{flex:0 0 143px;padding:8px;background:#fffdf7;border-color:var(--line)}.detail{padding:16px}.activity{grid-template-columns:20px 42px minmax(0,1fr);gap:6px}.activity .rowactions{grid-column:3;justify-content:start}.moneygrid{grid-template-columns:1fr 1fr}.record{padding:14px;flex-wrap:wrap}.fields{grid-template-columns:1fr}.wide{grid-column:auto}.stat strong{font-size:22px}.top .actions{gap:5px}.top .actions button{font-size:13px;padding:6px 9px}}
+@media print{.sidebar,.top,.actions,.rowactions,.daylist,button,.footer{display:none!important}.layout,.tripgrid{display:block}main{padding:0}.hero-art{display:none}.hero{display:block}.card{box-shadow:none;break-inside:avoid}.stats{margin:10px 0}.detail{border:0}.heading{margin:10px 0}}
+.ticketgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.ticket{padding:20px;overflow:hidden}.ticket-top,.ticket-bottom{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}.ticket h3{font-size:20px;margin:5px 0}.ticket-route{display:grid;grid-template-columns:1fr 35px 1fr;align-items:center;padding:20px 0;margin:12px 0;border-block:1px dashed var(--line);gap:8px}.ticket-route strong{font-size:17px;display:block;overflow-wrap:anywhere}.ticket-route div{font-size:13px}.ticket-plane{text-align:center;color:var(--terra);font-size:22px!important}.ticket-info{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ticket-info span{font-size:12px;color:var(--muted);display:block}.ticket-info strong{font-size:14px;overflow-wrap:anywhere}.ticket-bottom{border-top:1px dashed var(--line);padding-top:14px;margin-top:12px}.ticket-bottom .note{max-width:100%}@media(max-width:1050px){.ticketgrid{grid-template-columns:1fr}}.trip-date{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.6;letter-spacing:.2px}.brand{font-size:25px;letter-spacing:1px}.departure{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-block:1px dashed var(--line);padding:16px 0;margin:12px 0}.departure>div:last-child{grid-column:1/-1}.departure strong{display:block;font-size:18px;overflow-wrap:anywhere}.departure .departure-time{font-family:Georgia,serif;font-size:28px;color:var(--green);line-height:1.25}.departure .eyebrow{display:block;margin-bottom:4px}.ticket-bottom .note{font-size:12px}@media(max-width:760px){.trip-date{margin-top:4px}.brand{font-size:22px}}</style>
+</head>
+<body><div class="layout"><aside class="sidebar"><div><div class="brand" id="tripTitle">2027澳洲行</div><div class="trip-date" id="tripDates">2027-01-30 – 2027-02-12</div></div><nav class="nav" id="nav" aria-label="主要功能"></nav><div class="sidebar-bottom"><strong>自己的旅行，自己安排。</strong>資料儲存在此瀏覽器<br>記得匯出備份，以便跨裝置使用。</div></aside><main><div class="top"><div><div class="eyebrow">MY TRAVEL JOURNAL</div><div class="saved" id="saved">本機儲存 · 可自由編輯</div></div><div class="actions"><button id="importBtn">匯入行程</button><button id="exportBtn">匯出備份</button><button id="settingsBtn" class="primary">編輯旅程</button></div></div>
+<div class="stats" id="stats"></div><section id="content"></section><p class="footer">TRAVEL SLOWLY · SEE MORE · REMEMBER EVERYTHING</p></main></div>
+<dialog class="modal" id="modal"><form id="editForm" class="modal-inner"><h2 id="modalTitle"></h2><div class="fields" id="fields"></div><div class="modal-actions"><button type="button" id="cancelEdit">取消</button><button class="primary" type="submit">儲存變更</button></div></form></dialog><input type="file" id="importFile" accept=".json,application/json" hidden><input type="file" id="ticketFile" accept="application/pdf,image/png,image/jpeg,image/webp" hidden><div id="toast" class="toast" role="status" hidden></div>
+<script id="seed" type="application/json">{
+  "version": 1,
+  "meta": {
+    "title": "2027澳洲行",
+    "subtitle": "",
+    "start": "2027-01-30",
+    "end": "2027-02-12",
+    "adults": 8,
+    "children": 1,
+    "cars": 2,
+    "rate": 21.5
+  },
+  "days": [
+    {
+      "id": "d1",
+      "date": "2027-01-30",
+      "title": "雪梨抵達",
+      "stay": "雪梨",
+      "drive": "—",
+      "notes": "預約9人機場接送及幼兒座椅；抵達後視體力取消達令港",
+      "items": [
+        {
+          "id": "d1-上午-0",
+          "time": "12:15",
+          "title": "抵達",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d1-上午-1",
+          "time": "",
+          "title": "入境領行李",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d1-下午-0",
+          "time": "15:00",
+          "title": "入住",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d1-下午-1",
+          "time": "15:30",
+          "title": "環形碼頭",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d1-下午-2",
+          "time": "16:30",
+          "title": "歌劇院",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d1-下午-3",
+          "time": "17:30",
+          "title": "海港大橋",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d1-晚上-0",
+          "time": "18:30",
+          "title": "晚餐",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d1-晚上-1",
+          "time": "19:30",
+          "title": "達令港",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "date": "2027-01-31",
+      "title": "雪梨市區",
+      "stay": "雪梨",
+      "drive": "—",
+      "notes": "午餐後保留午睡；市集人多注意推車",
+      "items": [
+        {
+          "id": "d2-上午-0",
+          "time": "09:00",
+          "title": "皇家植物園",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d2-上午-1",
+          "time": "10:00",
+          "title": "麥考利夫人座椅",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d2-上午-2",
+          "time": "11:30",
+          "title": "岩石區市集",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d2-下午-0",
+          "time": "13:00",
+          "title": "午餐",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d2-下午-1",
+          "time": "14:00",
+          "title": "海港大橋",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d2-下午-2",
+          "time": "15:30",
+          "title": "QVB",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d2-下午-3",
+          "time": "16:30",
+          "title": "海德公園",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d2-下午-4",
+          "time": "17:00",
+          "title": "聖瑪麗教堂",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d2-晚上-0",
+          "time": "18:00",
+          "title": "唐人街晚餐",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "date": "2027-02-01",
+      "title": "海灘與渡輪",
+      "stay": "雪梨",
+      "drive": "—",
+      "notes": "Bondi 與 Manly 擇一為主；避免正午曝曬",
+      "items": [
+        {
+          "id": "d3-上午-0",
+          "time": "09:00",
+          "title": "Bondi Beach",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d3-上午-1",
+          "time": "10:00",
+          "title": "Icebergs",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d3-上午-2",
+          "time": "",
+          "title": "短程海岸步道",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d3-下午-0",
+          "time": "12:00",
+          "title": "午餐及午睡",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d3-下午-1",
+          "time": "",
+          "title": "Manly 渡輪視體力選配",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d3-晚上-0",
+          "time": "17:30",
+          "title": "晚餐",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d3-晚上-1",
+          "time": "",
+          "title": "返回飯店",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "date": "2027-02-02",
+      "title": "藍山國家公園",
+      "stay": "Katoomba",
+      "drive": "2–3 小時",
+      "notes": "兩車取車預留90分鐘；確認座椅安裝；纜車幼兒規則待確認",
+      "items": [
+        {
+          "id": "d4-上午-0",
+          "time": "08:30",
+          "title": "取車",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d4-上午-1",
+          "time": "09:30",
+          "title": "出發",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d4-上午-2",
+          "time": "11:30",
+          "title": "Leura 午餐",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d4-下午-0",
+          "time": "12:30",
+          "title": "Echo Point",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d4-下午-1",
+          "time": "13:30",
+          "title": "Scenic World",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d4-下午-2",
+          "time": "16:00",
+          "title": "Cahill’s Lookout",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d4-晚上-0",
+          "time": "17:30",
+          "title": "入住",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d4-晚上-1",
+          "time": "18:30",
+          "title": "晚餐採買",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d5",
+      "date": "2027-02-03",
+      "title": "海岸公路",
+      "stay": "Huskisson",
+      "drive": "4–5 小時",
+      "notes": "每約2小時停車休息；Berry 選配",
+      "items": [
+        {
+          "id": "d5-上午-0",
+          "time": "08:00",
+          "title": "出發",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d5-上午-1",
+          "time": "",
+          "title": "Bald Hill、Sea Cliff Bridge",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d5-上午-2",
+          "time": "",
+          "title": "途中休息",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d5-下午-0",
+          "time": "",
+          "title": "Kiama 午餐、噴水洞",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d5-下午-1",
+          "time": "",
+          "title": "Berry 選配",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d5-晚上-0",
+          "time": "",
+          "title": "抵達住宿、晚餐",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d6",
+      "date": "2027-02-04",
+      "title": "傑維斯灣",
+      "stay": "Huskisson",
+      "drive": "約 1 小時",
+      "notes": "巡航確認幼兒救生衣與票券；午後午睡，海灘擇一",
+      "items": [
+        {
+          "id": "d6-上午-0",
+          "time": "",
+          "title": "海豚巡航（待訂）",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d6-上午-1",
+          "time": "",
+          "title": "午餐",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d6-下午-0",
+          "time": "",
+          "title": "午睡",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d6-下午-1",
+          "time": "",
+          "title": "Hyams Beach 或 Murrays Beach 擇一",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d6-晚上-0",
+          "time": "",
+          "title": "返回住宿、晚餐",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d7",
+      "date": "2027-02-05",
+      "title": "袋鼠與海豹",
+      "stay": "Eden",
+      "drive": "5–6 小時",
+      "notes": "長途日；Pebbly Beach 與 Central Tilba 選配；預留休息",
+      "items": [
+        {
+          "id": "d7-上午-0",
+          "time": "07:30",
+          "title": "出發",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d7-上午-1",
+          "time": "",
+          "title": "Pebbly Beach 選配",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d7-上午-2",
+          "time": "",
+          "title": "Batemans Bay 午餐",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d7-下午-0",
+          "time": "",
+          "title": "Narooma 澳洲岩及海豹",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d7-下午-1",
+          "time": "",
+          "title": "Central Tilba 選配",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d7-下午-2",
+          "time": "",
+          "title": "途中休息",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d7-晚上-0",
+          "time": "",
+          "title": "抵達 Eden",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d7-晚上-1",
+          "time": "",
+          "title": "除夕晚餐",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d8",
+      "date": "2027-02-06",
+      "title": "跨州海岸",
+      "stay": "Lakes Entrance",
+      "drive": "3–4 小時",
+      "notes": "途中休息、補水換尿布；下午只安排一處海灘",
+      "items": [
+        {
+          "id": "d8-上午-0",
+          "time": "09:00",
+          "title": "Eden 海港",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d8-上午-1",
+          "time": "10:00",
+          "title": "出發",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d8-下午-0",
+          "time": "13:30",
+          "title": "午餐",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d8-下午-1",
+          "time": "14:30",
+          "title": "Lookout",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d8-下午-2",
+          "time": "15:30",
+          "title": "Ninety Mile Beach",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d8-晚上-0",
+          "time": "17:00",
+          "title": "湖畔",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d8-晚上-1",
+          "time": "18:30",
+          "title": "新年晚餐",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d9",
+      "date": "2027-02-07",
+      "title": "無尾熊與企鵝",
+      "stay": "Cowes",
+      "drive": "4–5.5 小時",
+      "notes": "長途日；取消 Nobbies 為預設；企鵝活動可由部分成人帶幼兒先休息",
+      "items": [
+        {
+          "id": "d9-上午-0",
+          "time": "07:30",
+          "title": "出發",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d9-上午-1",
+          "time": "",
+          "title": "Raymond Island 無尾熊步道",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d9-下午-0",
+          "time": "",
+          "title": "午餐後前往 Cowes",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d9-下午-1",
+          "time": "",
+          "title": "途中休息",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d9-下午-2",
+          "time": "",
+          "title": "入住及午睡",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d9-晚上-0",
+          "time": "",
+          "title": "提早晚餐",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d9-晚上-1",
+          "time": "",
+          "title": "企鵝歸巢（幼兒可由成人陪同先休息）",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "date": "2027-02-08",
+      "title": "蒸汽火車",
+      "stay": "Melbourne 西側",
+      "drive": "3–4 小時",
+      "notes": "依實際火車班次；確認推車及幼兒票；取消 Sassafras 若延誤",
+      "items": [
+        {
+          "id": "d10-上午-0",
+          "time": "",
+          "title": "前往 Belgrave",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d10-上午-1",
+          "time": "",
+          "title": "蒸汽火車依訂票班次",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d10-下午-0",
+          "time": "",
+          "title": "Lakeside 午餐及回程",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d10-下午-1",
+          "time": "",
+          "title": "Sassafras 選配",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d10-晚上-0",
+          "time": "",
+          "title": "入住墨爾本、晚餐",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d11",
+      "date": "2027-02-09",
+      "title": "大洋路上半段",
+      "stay": "Apollo Bay",
+      "drive": "3–4 小時",
+      "notes": "沿途景點擇三；午睡與休息優先",
+      "items": [
+        {
+          "id": "d11-上午-0",
+          "time": "",
+          "title": "Torquay、Bells Beach 或燈塔擇一",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d11-下午-0",
+          "time": "",
+          "title": "Memorial Arch",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d11-下午-1",
+          "time": "",
+          "title": "Lorne 午餐",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d11-下午-2",
+          "time": "",
+          "title": "Kennett River 選配",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d11-晚上-0",
+          "time": "",
+          "title": "Apollo Bay 入住、晚餐",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d12",
+      "date": "2027-02-10",
+      "title": "大洋路精華",
+      "stay": "Port Campbell",
+      "drive": "2–3 小時",
+      "notes": "Gibson Steps 階梯不適合推車；以觀景台為主",
+      "items": [
+        {
+          "id": "d12-上午-0",
+          "time": "",
+          "title": "Maits Rest（視推車條件）",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d12-上午-1",
+          "time": "",
+          "title": "十二門徒岩觀景台",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d12-下午-0",
+          "time": "",
+          "title": "午餐、午睡",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d12-下午-1",
+          "time": "",
+          "title": "Loch Ard Gorge、London Bridge 擇一或二",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d12-晚上-0",
+          "time": "",
+          "title": "Port Campbell 入住",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d12-晚上-1",
+          "time": "",
+          "title": "夕陽選配",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d13",
+      "date": "2027-02-11",
+      "title": "返回墨爾本",
+      "stay": "Melbourne CBD",
+      "drive": "4–5 小時",
+      "notes": "優先還車；St Kilda 選配；確認兩車還車時間",
+      "items": [
+        {
+          "id": "d13-上午-0",
+          "time": "08:00",
+          "title": "內陸公路返回",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d13-上午-1",
+          "time": "",
+          "title": "途中休息",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d13-下午-0",
+          "time": "",
+          "title": "Brighton 選配",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d13-下午-1",
+          "time": "",
+          "title": "加油及兩車還車",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d13-晚上-0",
+          "time": "",
+          "title": "入住",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d13-晚上-1",
+          "time": "",
+          "title": "市區散步及晚餐",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d14",
+      "date": "2027-02-12",
+      "title": "墨爾本與回程",
+      "stay": "飛機上",
+      "drive": "—",
+      "notes": "預約9人接送與幼兒座椅；19:30前抵達機場為目標",
+      "items": [
+        {
+          "id": "d14-上午-0",
+          "time": "",
+          "title": "退房寄行李",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d14-上午-1",
+          "time": "",
+          "title": "市場及圖書館",
+          "period": "上午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d14-下午-0",
+          "time": "",
+          "title": "午餐、午睡",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d14-下午-1",
+          "time": "",
+          "title": "市區購物",
+          "period": "下午",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d14-晚上-0",
+          "time": "17:30",
+          "title": "領行李",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d14-晚上-1",
+          "time": "18:00",
+          "title": "預約接送",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d14-晚上-2",
+          "time": "19:30",
+          "title": "前抵達機場",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        },
+        {
+          "id": "d14-晚上-3",
+          "time": "23:20",
+          "title": "起飛",
+          "period": "晚上",
+          "notes": "",
+          "done": false
+        }
+      ]
+    }
+  ],
+  "stays": [
+    {
+      "id": "s0",
+      "title": "Sydney CBD",
+      "start": "01/30",
+      "end": "02/02",
+      "status": "未預訂",
+      "notes": "8大1小；四臥室或4雙人房；確認嬰兒床、冷氣、入住上限；自駕日需2車位",
+      "nights": 3
+    },
+    {
+      "id": "s1",
+      "title": "Katoomba",
+      "start": "02/02",
+      "end": "02/03",
+      "status": "未預訂",
+      "notes": "8大1小；四臥室或4雙人房；確認嬰兒床、冷氣、入住上限；自駕日需2車位",
+      "nights": 1
+    },
+    {
+      "id": "s2",
+      "title": "Huskisson",
+      "start": "02/03",
+      "end": "02/05",
+      "status": "未預訂",
+      "notes": "8大1小；四臥室或4雙人房；確認嬰兒床、冷氣、入住上限；自駕日需2車位",
+      "nights": 2
+    },
+    {
+      "id": "s3",
+      "title": "Eden",
+      "start": "02/05",
+      "end": "02/06",
+      "status": "未預訂",
+      "notes": "8大1小；四臥室或4雙人房；確認嬰兒床、冷氣、入住上限；自駕日需2車位",
+      "nights": 1
+    },
+    {
+      "id": "s4",
+      "title": "Lakes Entrance",
+      "start": "02/06",
+      "end": "02/07",
+      "status": "未預訂",
+      "notes": "8大1小；四臥室或4雙人房；確認嬰兒床、冷氣、入住上限；自駕日需2車位",
+      "nights": 1
+    },
+    {
+      "id": "s5",
+      "title": "Cowes",
+      "start": "02/07",
+      "end": "02/08",
+      "status": "未預訂",
+      "notes": "8大1小；四臥室或4雙人房；確認嬰兒床、冷氣、入住上限；自駕日需2車位",
+      "nights": 1
+    },
+    {
+      "id": "s6",
+      "title": "Melbourne 西側",
+      "start": "02/08",
+      "end": "02/09",
+      "status": "未預訂",
+      "notes": "8大1小；四臥室或4雙人房；確認嬰兒床、冷氣、入住上限；自駕日需2車位",
+      "nights": 1
+    },
+    {
+      "id": "s7",
+      "title": "Apollo Bay",
+      "start": "02/09",
+      "end": "02/10",
+      "status": "未預訂",
+      "notes": "8大1小；四臥室或4雙人房；確認嬰兒床、冷氣、入住上限；自駕日需2車位",
+      "nights": 1
+    },
+    {
+      "id": "s8",
+      "title": "Port Campbell",
+      "start": "02/10",
+      "end": "02/11",
+      "status": "未預訂",
+      "notes": "8大1小；四臥室或4雙人房；確認嬰兒床、冷氣、入住上限；自駕日需2車位",
+      "nights": 1
+    },
+    {
+      "id": "s9",
+      "title": "Melbourne CBD",
+      "start": "02/11",
+      "end": "02/12",
+      "status": "未預訂",
+      "notes": "8大1小；四臥室或4雙人房；確認嬰兒床、冷氣、入住上限；自駕日需2車位",
+      "nights": 1
+    }
+  ],
+  "flights": [
+    {
+      "id": "s10",
+      "title": "去程起飛",
+      "start": "01/29",
+      "end": "23:50",
+      "status": "待確認",
+      "notes": "出發機場與航班號未提供"
+    },
+    {
+      "id": "s11",
+      "title": "抵達雪梨",
+      "start": "01/30",
+      "end": "12:15",
+      "status": "待確認",
+      "notes": ""
+    },
+    {
+      "id": "s12",
+      "title": "墨爾本起飛",
+      "start": "02/12",
+      "end": "23:20",
+      "status": "待確認",
+      "notes": ""
+    },
+    {
+      "id": "s13",
+      "title": "回程抵達（預估）",
+      "start": "02/13",
+      "end": "待確認",
+      "status": "待確認",
+      "notes": "以機票為準"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b0",
+      "title": "租車",
+      "date": "02/02 08:30–02/11 16:00",
+      "url": "https://www.rentalcars.com/",
+      "status": "待辦",
+      "notes": "兩台大型車；確認9人座位、行李、1張合規幼兒座椅"
+    },
+    {
+      "id": "b1",
+      "title": "住宿",
+      "date": "01/30–02/12",
+      "url": "https://www.booking.com/",
+      "status": "待辦",
+      "notes": "四臥室或4雙人房；確認9人入住及嬰兒床"
+    },
+    {
+      "id": "b2",
+      "title": "Scenic World",
+      "date": "02/02",
+      "url": "https://www.scenicworld.com.au/",
+      "status": "待辦",
+      "notes": ""
+    },
+    {
+      "id": "b3",
+      "title": "海豚巡航",
+      "date": "02/04",
+      "url": "https://www.jervisbaywild.com.au/",
+      "status": "待辦",
+      "notes": "確認1歲幼兒可登船、救生衣及票券"
+    },
+    {
+      "id": "b4",
+      "title": "Booderee 國家公園",
+      "date": "02/04",
+      "url": "https://parksaustralia.gov.au/booderee/",
+      "status": "待辦",
+      "notes": ""
+    },
+    {
+      "id": "b5",
+      "title": "企鵝歸巢",
+      "date": "02/07",
+      "url": "https://www.penguins.org.au/",
+      "status": "待辦",
+      "notes": "確認幼兒票及推車規則；預留提前離場方案"
+    },
+    {
+      "id": "b6",
+      "title": "蒸汽火車",
+      "date": "02/08",
+      "url": "https://puffingbilly.com.au/",
+      "status": "待辦",
+      "notes": "確認幼兒票、推車寄放與班次"
+    },
+    {
+      "id": "b7",
+      "title": "十二門徒岩",
+      "date": "02/10",
+      "url": "https://www.parks.vic.gov.au/",
+      "status": "待辦",
+      "notes": ""
+    },
+    {
+      "id": "b8",
+      "title": "ETA／簽證",
+      "date": "出發前",
+      "url": "https://immi.homeaffairs.gov.au/",
+      "status": "待辦",
+      "notes": "9人各自確認護照及簽證"
+    },
+    {
+      "id": "b9",
+      "title": "機場接送",
+      "date": "01/30、02/12",
+      "url": "",
+      "status": "待辦",
+      "notes": "9人及行李；確認幼兒座椅"
+    },
+    {
+      "id": "b10",
+      "title": "兒童安全座椅",
+      "date": "02/02–02/11",
+      "url": "",
+      "status": "待辦",
+      "notes": "預約並確認符合澳洲標準及幼兒身高"
+    }
+  ],
+  "packing": [
+    {
+      "id": "p0",
+      "title": "護照",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p1",
+      "title": "ETA／適用簽證",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p2",
+      "title": "電子機票",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p3",
+      "title": "台灣駕照與國際駕照",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p4",
+      "title": "租車確認單與信用卡",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p5",
+      "title": "住宿確認單",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p6",
+      "title": "旅遊保險",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p7",
+      "title": "離線地圖與手機車架",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p8",
+      "title": "eSIM／網路",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p9",
+      "title": "Type I 轉接頭",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p10",
+      "title": "行動電源（隨身攜帶）",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p11",
+      "title": "防曬乳、帽子、墨鏡",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p12",
+      "title": "水壺、泳衣",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p13",
+      "title": "薄外套、防風外套",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p14",
+      "title": "好走的鞋",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p15",
+      "title": "常備藥及處方證明（如需）",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p16",
+      "title": "少量澳幣",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p17",
+      "title": "緊急聯絡資訊",
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "p18",
+      "title": "幼兒護照及簽證",
+      "done": false,
+      "notes": "確認獨立申請"
+    },
+    {
+      "id": "p19",
+      "title": "尿布、濕紙巾、換尿布墊",
+      "done": false,
+      "notes": "車內隨身包"
+    },
+    {
+      "id": "p20",
+      "title": "奶粉／副食品、奶瓶",
+      "done": false,
+      "notes": "依入境規定申報食品"
+    },
+    {
+      "id": "p21",
+      "title": "推車、背巾",
+      "done": false,
+      "notes": "確認航空及景點規則"
+    },
+    {
+      "id": "p22",
+      "title": "幼兒安全座椅",
+      "done": false,
+      "notes": "租車預約及安裝確認"
+    },
+    {
+      "id": "p23",
+      "title": "嬰兒床及睡袋",
+      "done": false,
+      "notes": "向住宿確認安全睡眠安排"
+    },
+    {
+      "id": "p24",
+      "title": "幼兒常備用品",
+      "done": false,
+      "notes": "依醫師建議準備"
+    },
+    {
+      "id": "p25",
+      "title": "幼兒防曬及遮陽帽",
+      "done": false,
+      "notes": "避免高溫與直曬"
+    }
+  ],
+  "safety": [
+    {
+      "id": "n0",
+      "title": "駕照",
+      "notes": "台灣駕照正本及有效國際駕照；確認州別與租車公司要求",
+      "url": "https://www.service.nsw.gov.au/"
+    },
+    {
+      "id": "n1",
+      "title": "租車",
+      "notes": "雪梨取車、墨爾本還車；確認跨州、異地費、不限里程、額外駕駛、信用卡押金",
+      "url": ""
+    },
+    {
+      "id": "n2",
+      "title": "保險",
+      "notes": "確認自負額、輪胎、玻璃、道路救援及除外條款",
+      "url": ""
+    },
+    {
+      "id": "n3",
+      "title": "靠左行駛",
+      "notes": "右駕靠左；圓環讓右方來車；全員繫安全帶；勿手持手機",
+      "url": ""
+    },
+    {
+      "id": "n4",
+      "title": "疲勞",
+      "notes": "每約2小時休息；避免黃昏與夜間長途行車；長途日刪減景點",
+      "url": ""
+    },
+    {
+      "id": "n5",
+      "title": "過路費",
+      "notes": "確認電子收費及租車公司管理費",
+      "url": ""
+    },
+    {
+      "id": "n6",
+      "title": "野生動物",
+      "notes": "保持距離、不餵食；遇動物減速，不突然轉向",
+      "url": ""
+    },
+    {
+      "id": "n7",
+      "title": "火災與道路",
+      "notes": "每日出發前確認警報及道路封閉；有撤離指示立即遵從",
+      "url": "https://www.emergency.vic.gov.au/"
+    },
+    {
+      "id": "n8",
+      "title": "NSW 火災",
+      "notes": "查詢火災警報與禁火規定",
+      "url": "https://www.rfs.nsw.gov.au/"
+    },
+    {
+      "id": "n9",
+      "title": "道路資訊",
+      "notes": "查詢 NSW 路況",
+      "url": "https://www.livetraffic.com/"
+    },
+    {
+      "id": "n10",
+      "title": "海灘",
+      "notes": "紅黃旗間游泳；注意離岸流及潮汐；不跨越封閉區",
+      "url": "https://beachsafe.org.au/"
+    },
+    {
+      "id": "n11",
+      "title": "夏季",
+      "notes": "SPF50+、帽子、水壺、防風外套；留意高溫",
+      "url": ""
+    },
+    {
+      "id": "n12",
+      "title": "緊急事件",
+      "notes": "警察、消防、救護緊急電話 000",
+      "url": ""
+    },
+    {
+      "id": "n13",
+      "title": "入境",
+      "notes": "提前辦理適用簽證；食品、植物、動物製品依規定申報",
+      "url": "https://www.agriculture.gov.au/biosecurity-trade/travelling"
+    },
+    {
+      "id": "n14",
+      "title": "時間",
+      "notes": "NSW 與 VIC 旅遊期間通常均為 AEDT；行程使用當地時間",
+      "url": ""
+    },
+    {
+      "id": "n15",
+      "title": "機場",
+      "notes": "回程預計20:00前抵達；確認航空公司報到截止與退稅要求",
+      "url": ""
+    },
+    {
+      "id": "n16",
+      "title": "預約",
+      "notes": "所有2027班次、票價、營業及入場規則未即時查證，出發前確認",
+      "url": ""
+    },
+    {
+      "id": "n17",
+      "title": "備案",
+      "notes": "下雨改市區／小鎮；火災或封路依官方指示改線，不強行進入",
+      "url": ""
+    },
+    {
+      "id": "n18",
+      "title": "幼兒座椅",
+      "notes": "1歲幼兒使用符合 AS/NZS 1754、適合身高的核准座椅；建議在座椅允許範圍內維持後向；確認 NSW/VIC 規定。",
+      "url": "https://www.transport.nsw.gov.au/"
+    },
+    {
+      "id": "n19",
+      "title": "雙車同行",
+      "notes": "各車至少一名合格駕駛；建議備援駕駛；約定集合點，不為跟車而超速。",
+      "url": ""
+    },
+    {
+      "id": "n20",
+      "title": "幼兒作息",
+      "notes": "每約2小時停車休息，視幼兒需求增加；不可獨留車內；午睡及換尿布優先。",
+      "url": ""
+    },
+    {
+      "id": "n21",
+      "title": "幼兒安全",
+      "notes": "海邊及泳池近距離看護；住宿確認嬰兒床安全、樓梯與陽台；避免高溫曝曬。",
+      "url": ""
+    },
+    {
+      "id": "n22",
+      "title": "醫療",
+      "notes": "緊急電話000；非緊急健康諮詢 Healthdirect 1800 022 222；確認幼兒旅遊保險。",
+      "url": "https://www.healthdirect.gov.au/"
+    }
+  ],
+  "budget": [
+    {
+      "id": "c0",
+      "title": "住宿（整戶）",
+      "qty": 13,
+      "price": 800,
+      "actual": 0,
+      "notes": "每晚整戶／4房合計"
+    },
+    {
+      "id": "c1",
+      "title": "租車及保險",
+      "qty": 20,
+      "price": 180,
+      "actual": 0,
+      "notes": "2車×10天"
+    },
+    {
+      "id": "c2",
+      "title": "油錢",
+      "qty": 2,
+      "price": 380,
+      "actual": 0,
+      "notes": "每車估算"
+    },
+    {
+      "id": "c3",
+      "title": "異地還車費",
+      "qty": 2,
+      "price": 250,
+      "actual": 0,
+      "notes": "每車估算"
+    },
+    {
+      "id": "c4",
+      "title": "停車交通及接送",
+      "qty": 1,
+      "price": 850,
+      "actual": 0,
+      "notes": "全團估算"
+    },
+    {
+      "id": "c5",
+      "title": "成人餐飲",
+      "qty": 112,
+      "price": 60,
+      "actual": 0,
+      "notes": "成人×14天"
+    },
+    {
+      "id": "c6",
+      "title": "成人景點",
+      "qty": 8,
+      "price": 350,
+      "actual": 0,
+      "notes": "成人票估算"
+    },
+    {
+      "id": "c7",
+      "title": "幼兒餐飲及用品",
+      "qty": 14,
+      "price": 25,
+      "actual": 0,
+      "notes": "幼兒×14天"
+    },
+    {
+      "id": "c8",
+      "title": "幼兒景點",
+      "qty": 1,
+      "price": 80,
+      "actual": 0,
+      "notes": "依實際票價"
+    },
+    {
+      "id": "c9",
+      "title": "幼兒座椅",
+      "qty": 10,
+      "price": 15,
+      "actual": 0,
+      "notes": "每日租金估算"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "ticket-outbound",
+      "title": "去程機票",
+      "date": "2027-01-29",
+      "departureTime": "23:50",
+      "from": "待確認",
+      "attachment": null
+    },
+    {
+      "id": "ticket-return",
+      "title": "回程機票",
+      "date": "2027-02-12",
+      "departureTime": "23:20",
+      "from": "Melbourne (MEL)",
+      "attachment": null
+    }
+  ]
+}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), seed=JSON.parse($('seed').textContent), KEY='slow-travel-journal-v1';
+const clone=x=>JSON.parse(JSON.stringify(x));let data=clone(seed), tab='days', active='', pending, timer;
+const sections=[['days','▤','每日行程'],['stays','⌂','住宿安排'],['tickets','✈','航班與機票'],['bookings','◇','預訂事項'],['budget','＄','旅費預算'],['packing','✓','行李清單'],['safety','◎','注意事項']];
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=x=>Number.isFinite(Number(x))?Math.max(0,Number(x)):0;
+const money=x=>Math.round(x).toLocaleString('zh-TW'), aud=x=>'A$'+Number(x).toLocaleString('en-AU',{maximumFractionDigits:2});
+const uid=()=>crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2);
+const safeUrl=x=>{try{let u=new URL(x);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}};
+const valid=d=>d&&d.version===1&&d.meta&&typeof d.meta.title==='string'&&sections.every(([k])=>Array.isArray(d[k])&&d[k].every(x=>x&&typeof x.id==='string'&&typeof x.title==='string'))&&d.days.every(x=>Array.isArray(x.items)&&x.items.every(i=>i&&typeof i.id==='string'&&typeof i.title==='string'));
+function migrate(x){if(x&&x.version===1){if(!Array.isArray(x.tickets))x.tickets=clone(seed.tickets);if(x.meta?.title==='澳洲公路旅行')x.meta.title='2027澳洲行'}return x} try{let x=migrate(JSON.parse(localStorage.getItem(KEY)));if(valid(x))data=x}catch{}
+function toast(m){clearTimeout(timer);$('toast').textContent=m;$('toast').hidden=false;timer=setTimeout(()=>$('toast').hidden=true,2700)}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data));$('saved').textContent='✓ 已儲存於此瀏覽器 · '+new Date().toLocaleTimeString('zh-TW',{hour:'2-digit',minute:'2-digit'})}catch{$('saved').textContent='無法儲存於瀏覽器，請立即匯出備份';toast('儲存失敗，請匯出備份')}}
+const sortDays=()=>data.days.sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+const day=()=>data.days.find(d=>d.id===active);
+const budgetTotal=()=>data.budget.reduce((s,b)=>s+num(b.qty)*num(b.price),0);
+const actualTotal=()=>data.budget.reduce((s,b)=>s+num(b.actual),0);
+const doneCount=()=>data.bookings.filter(x=>x.status==='已完成'||x.status==='已預訂').length;
+const stat=(k,v,small)=>'<div class="stat"><span>'+esc(k)+'</span><strong>'+esc(v)+'</strong><span>'+esc(small)+'</span></div>';
+function render(){sortDays();if(!day())active=data.days[0]?.id||'';let m=data.meta;$('tripTitle').textContent=m.title;$('tripDates').textContent=m.start+' – '+m.end;document.title=m.title;$('stats').innerHTML=stat('旅遊天數',data.days.length+' 天','可自由新增日期')+stat('住宿晚數',data.stays.reduce((s,x)=>s+num(x.nights),0)+' 晚','住宿安排')+stat('預估全團旅費','NT$ '+money(budgetTotal()*num(m.rate)),'不含未列項目')+stat('預訂完成',doneCount()+'/'+data.bookings.length,'行前準備進度');$('nav').innerHTML=sections.map(([k,i,t])=>'<button data-tab="'+k+'" class="'+(tab===k?'active':'')+'"><span class="icon">'+i+'</span>'+t+'</button>').join('');$('content').innerHTML=tab==='days'?renderDays():tab==='budget'?renderBudget():tab==='tickets'?renderTickets():renderList(tab);}
+function btn(t,a,id='',extra=''){return '<button type="button" class="small '+extra+'" data-action="'+a+'" data-id="'+esc(id)+'">'+esc(t)+'</button>'}
+function heading(title,desc,add=true){return '<div class="heading"><div><h2>'+esc(title)+'</h2><p>'+esc(desc)+'</p></div>'+(add?'<button class="primary" data-action="add">＋ 新增'+(tab==='days'?'日期':'項目')+'</button>':'')+'</div>'}
+function mapLink(x){return '<a class="small" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(x)+'" target="_blank" rel="noopener noreferrer">地圖</a>'}
+function renderDays(){let d=day();return heading('每日行程','選擇日期，整理每個停留點與旅途的小細節。')+'<div class="tripgrid"><div class="daylist">'+data.days.map((x,i)=>{let dt=String(x.date||'').split('-');return '<button class="day '+(x.id===active?'active':'')+'" data-day="'+esc(x.id)+'"><div class="datebox">'+esc(dt[2]||'–')+'<small>'+esc(dt[1]||'')+'月</small></div><div><strong>'+esc(x.title)+'</strong><span>DAY '+(i+1)+'</span></div></button>'}).join('')+'</div><div class="card detail">'+(!d?'<div class="empty">還沒有行程，建立第一天吧。</div>':'<div class="detailheader"><div><div class="eyebrow">DAY '+(data.days.indexOf(d)+1)+' · '+esc(d.date)+'</div><h3>'+esc(d.title)+'</h3></div><div class="rowactions">'+btn('編輯日期','edit',d.id)+btn('刪除','delete',d.id,'danger')+'</div></div><div class="subline"><span>⌂ '+esc(d.stay||'住宿待定')+'</span><span>◎ '+esc(d.drive||'車程待定')+'</span>'+mapLink(d.stay||d.title)+'</div>'+['上午','下午','晚上','其他'].map(p=>{let list=d.items.filter(x=>(['上午','下午','晚上'].includes(x.period)?x.period:'其他')===p);return '<div class="period">'+p+'</div>'+list.map((x,i)=>'<div class="activity"><input type="checkbox" aria-label="完成 '+esc(x.title)+'" data-toggle="activity" data-id="'+esc(x.id)+'" '+(x.done?'checked':'')+'><span class="time">'+esc(x.time||'—')+'</span><div><div class="acttitle '+(x.done?'done':'')+'">'+esc(x.title)+'</div>'+(x.notes?'<div class="note">'+esc(x.notes)+'</div>':'')+'</div><div class="rowactions">'+btn('↑','moveUp',x.id)+btn('↓','moveDown',x.id)+btn('編輯','editActivity',x.id)+btn('刪除','deleteActivity',x.id,'danger')+'</div></div>').join('')+'<button class="small ghost" data-action="addActivity" data-id="'+p+'">＋ 新增'+p+'行程</button>'}).join('')+'<div class="note-box"><strong>旅途筆記 / 注意事項</strong><p>'+esc(d.notes||'尚未新增注意事項')+'</p></div>')+'</div></div>'}
+function renderTickets(){let rows=data.tickets;return heading('航班與機票','起飛日期、時間及出發機場。可選擇附上電子機票。')+'<div class="ticketgrid">'+(rows.length?rows.map(x=>'<article class="card ticket"><div class="ticket-top"><div><div class="eyebrow">DEPARTURE</div><h3>'+esc(x.title)+'</h3></div><div class="rowactions">'+btn('編輯','edit',x.id)+btn('刪除','delete',x.id,'danger')+'</div></div><div class="departure"><div><span class="eyebrow">起飛日期</span><strong>'+esc(x.date||'待確認')+'</strong></div><div><span class="eyebrow">起飛時間</span><strong class="departure-time">'+esc(x.departureTime||'待確認')+'</strong></div><div><span class="eyebrow">出發地點</span><strong>'+esc(x.from||'待確認')+'</strong></div></div><div class="ticket-bottom"><span class="note">'+(x.attachment?esc(x.attachment.name):'可附上電子機票（選填）')+'</span><div class="rowactions">'+btn(x.attachment?'更換附件':'上傳 PDF / 圖片','attachTicket',x.id)+(x.attachment?btn('下載附件','downloadTicket',x.id)+btn('移除','removeAttachment',x.id,'danger'):'')+'</div></div></article>').join(''):'<div class="card empty">還沒有航班，點選新增項目。</div>')+'</div><p class="warning">附件只儲存在目前瀏覽器，不會上傳到 GitHub。每件最多 1 MB，合計最多 2 MB；含機票的備份請勿公開分享。</p>'}
+const listInfo={stays:['住宿安排','整理入住退房、房型、停車與訂房狀態。'],flights:['航班資訊','記錄航班時間與航班備註。'],bookings:['預訂事項','追蹤門票、車輛、接送及所有預約。'],packing:['行李清單','逐項勾選出發前的準備。'],safety:['注意事項','把自駕、幼兒照顧與旅途提醒整理在這裡。']};
+function link(x){let u=safeUrl(x);return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">參考網站</a>':''}
+function renderList(k){let [title,desc]=listInfo[k],items=data[k];let extra=k==='packing'?'<div class="card" style="padding:16px;margin-bottom:12px"><strong>已準備 '+items.filter(x=>x.done).length+' / '+items.length+'</strong><div class="progress"><div style="width:'+(items.length?items.filter(x=>x.done).length/items.length*100:0)+'%"></div></div></div>':k==='bookings'?'<div class="card" style="padding:16px;margin-bottom:12px"><strong>已完成 '+doneCount()+' / '+items.length+'</strong><div class="progress"><div style="width:'+(items.length?doneCount()/items.length*100:0)+'%"></div></div></div>':'';return heading(title,desc)+extra+'<div class="list">'+(items.length?items.map(x=>k==='packing'?'<div class="card checkrow"><input type="checkbox" data-toggle="packing" data-id="'+esc(x.id)+'" aria-label="已準備 '+esc(x.title)+'" '+(x.done?'checked':'')+'><div><strong class="'+(x.done?'done':'')+'">'+esc(x.title)+'</strong><div class="note">'+esc(x.notes)+'</div></div><div class="rowactions">'+btn('編輯','edit',x.id)+btn('刪除','delete',x.id,'danger')+'</div></div>':'<article class="card record"><div><div class="eyebrow">'+esc(k==='stays'?x.start+' — '+x.end+' · '+x.nights+' 晚':k==='flights'?x.start+' · '+x.end:k==='bookings'?x.date:'TRAVEL NOTE')+'</div><h3>'+esc(x.title)+'</h3>'+(x.status?'<span class="status '+(/未|待/.test(x.status)?'pending':'')+'">'+esc(x.status)+'</span>':'')+'<p class="note">'+esc(x.notes)+'</p>'+link(x.url)+(k==='stays'?' '+mapLink(x.title):'')+'</div><div class="rowactions">'+btn('編輯','edit',x.id)+btn('刪除','delete',x.id,'danger')+'</div></article>').join(''):'<div class="card empty">尚無資料，點選新增項目開始。</div>')+'</div>'}
+function renderBudget(){let total=budgetTotal(),actual=actualTotal(),rate=num(data.meta.rate),adults=num(data.meta.adults);return heading('旅費預算','預估與實際支出分開記錄，台幣依旅程設定的匯率換算。')+'<div class="moneygrid">'+stat('預估全團',aud(total),'NT$ '+money(total*rate))+stat('實際支出',aud(actual),'NT$ '+money(actual*rate))+stat('每成人預估分攤',adults?'NT$ '+money(total*rate/adults):'—','包含幼兒費用')+'</div><div class="card tablewrap"><table class="table"><thead><tr><th>項目</th><th>數量</th><th>單價 AUD</th><th>預估 AUD</th><th>實際 AUD</th><th>操作</th></tr></thead><tbody>'+data.budget.map(b=>'<tr><td><strong>'+esc(b.title)+'</strong><div class="note">'+esc(b.notes)+'</div></td><td>'+num(b.qty)+'</td><td>'+aud(num(b.price))+'</td><td>'+aud(num(b.qty)*num(b.price))+'</td><td>'+aud(num(b.actual))+'</td><td>'+btn('編輯','edit',b.id)+' '+btn('刪除','delete',b.id,'danger')+'</td></tr>').join('')+'<tr><td><strong>合計</strong></td><td></td><td></td><td><strong>'+aud(total)+'</strong></td><td><strong>'+aud(actual)+'</strong></td><td></td></tr></tbody></table></div><p class="warning">預設金額是估算，不是實際報價；可自行編輯匯率、單價、數量及實際支出。人數、租車數量變更後也需更新相關預算項目。</p>'}
+const F=(key,label,type='text',options)=>({key,label,type,options});
+const schema={tickets:[F('title','航班名稱'),F('date','起飛日期','date'),F('departureTime','起飛時間','time'),F('from','出發地點')],meta:[F('title','旅程名稱'),F('start','開始日期','date'),F('end','結束日期','date'),F('adults','成人數','number'),F('children','幼兒數','number'),F('cars','車輛數','number'),F('rate','匯率 TWD / AUD','number')],days:[F('title','當日主題'),F('date','日期','date'),F('stay','住宿地點'),F('drive','預估車程'),F('notes','注意事項','textarea')],activity:[F('title','行程名稱'),F('time','時間','time'),F('period','時段','select',['上午','下午','晚上','其他']),F('notes','備註','textarea')],stays:[F('title','住宿地點或名稱'),F('start','入住日期'),F('end','退房日期'),F('nights','晚數','number'),F('status','訂房狀態','select',['未預訂','已預訂','待確認','已確認']),F('notes','房型、訂單或其他備註','textarea')],flights:[F('title','航班名稱'),F('start','日期'),F('end','時間'),F('status','狀態','select',['待確認','已確認']),F('notes','班機號碼、機場與備註','textarea')],bookings:[F('title','預訂項目'),F('date','日期／時間'),F('status','狀態','select',['待辦','處理中','已完成']),F('url','參考網址','url'),F('notes','確認號與備註','textarea')],packing:[F('title','行李項目'),F('notes','備註','textarea')],safety:[F('title','事項名稱'),F('notes','詳細內容','textarea'),F('url','參考網址','url')],budget:[F('title','預算項目'),F('qty','數量','number'),F('price','單價（AUD）','number'),F('actual','實際總支出（AUD）','number'),F('notes','備註','textarea')]};
+function edit(k,obj,isNew=false){pending={k,obj,isNew};$('modalTitle').textContent=k==='meta'?'編輯旅程':(isNew?'新增':'編輯')+(k==='activity'?'行程':k==='days'?'日期':'項目');$('fields').innerHTML=schema[k].map(f=>{let v=obj[f.key]??'',wide=['textarea','url'].includes(f.type)||f.key==='title'||f.key==='subtitle';let input=f.type==='textarea'?'<textarea name="'+f.key+'">'+esc(v)+'</textarea>':f.type==='select'?'<select name="'+f.key+'">'+f.options.map(o=>'<option '+(o===v?'selected':'')+'>'+esc(o)+'</option>').join('')+'</select>':'<input name="'+f.key+'" type="'+f.type+'" value="'+esc(v)+'" '+(f.type==='number'?'min="0" step="any" required':(['title','date'].includes(f.key)?'required':''))+'>';return '<label class="field '+(wide?'wide':'')+'">'+esc(f.label)+input+'</label>'}).join('');$('modal').showModal()}
+function newItem(k,period){let obj={id:uid(),title:'',notes:''};if(k==='days'){let date=data.days.at(-1)?.date||data.meta.start;let dt=new Date(date+'T12:00:00');if(Number.isFinite(dt.valueOf())){if(data.days.length)dt.setDate(dt.getDate()+1);date=dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0')}Object.assign(obj,{date,items:[],stay:'',drive:''})}if(k==='activity')Object.assign(obj,{period:period||'上午',time:'',done:false});if(k==='stays')Object.assign(obj,{nights:1,status:'未預訂'});if(k==='flights')obj.status='待確認';if(k==='tickets')Object.assign(obj,{attachment:null});if(k==='bookings')obj.status='待辦';if(k==='packing')obj.done=false;if(k==='budget')Object.assign(obj,{qty:1,price:0,actual:0});edit(k,obj,true)}
+$('editForm').addEventListener('submit',e=>{e.preventDefault();let {k,obj,isNew}=pending;let fd=new FormData(e.target);for(let f of schema[k]){let v=fd.get(f.key);obj[f.key]=f.type==='number'?num(v):String(v??'').trim()}if(!obj.title)return;if(isNew){if(k==='activity')day().items.push(obj);else data[k].push(obj);if(k==='days')active=obj.id}save();$('modal').close();render();toast('已儲存變更')});
+$('cancelEdit').onclick=()=>$('modal').close();
+$('settingsBtn').onclick=()=>edit('meta',data.meta);
+$('nav').addEventListener('click',e=>{let b=e.target.closest('[data-tab]');if(b){tab=b.dataset.tab;render()}});
+$('content').addEventListener('click',e=>{let dayBtn=e.target.closest('[data-day]');if(dayBtn){active=dayBtn.dataset.day;render();return}let b=e.target.closest('[data-action]');if(!b)return;let a=b.dataset.action,id=b.dataset.id,d=day(),x=data[tab].find(z=>z.id===id),item=d?.items.find(z=>z.id===id);if(a==='attachTicket'&&x){$('ticketFile').dataset.id=x.id;$('ticketFile').click()}if(a==='downloadTicket'&&x?.attachment){let f=x.attachment;if(typeof f.data==='string'&&/^data:(application\/pdf|image\/(png|jpeg|webp));base64,[A-Za-z0-9+/=]+$/.test(f.data)){let a=document.createElement('a');a.href=f.data;a.download=f.name||'ticket';a.click()}else toast('附件格式不正確')}if(a==='removeAttachment'&&x?.attachment&&confirm('確定移除附件？')){x.attachment=null;save();render()}if(a==='add')newItem(tab);if(a==='edit'&&x)edit(tab,x);if(a==='delete'&&x&&confirm('確定刪除「'+x.title+'」？')){data[tab]=data[tab].filter(z=>z.id!==id);save();render();toast('已刪除')}if(a==='addActivity')newItem('activity',id);if(a==='editActivity'&&item)edit('activity',item);if(a==='deleteActivity'&&item&&confirm('確定刪除此行程？')){d.items=d.items.filter(z=>z.id!==id);save();render()}if((a==='moveUp'||a==='moveDown')&&item){let same=d.items.filter(z=>z.period===item.period),i=same.indexOf(item),j=i+(a==='moveUp'?-1:1);if(j>=0&&j<same.length){let p=d.items.indexOf(item),q=d.items.indexOf(same[j]);[d.items[p],d.items[q]]=[d.items[q],d.items[p]];save();render()}}});
+$('content').addEventListener('change',e=>{let el=e.target;if(!el.dataset.toggle)return;let items=el.dataset.toggle==='activity'?day().items:data.packing;let item=items.find(z=>z.id===el.dataset.id);if(item){item.done=el.checked;save();render()}});
+$('exportBtn').onclick=()=>{let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='travel-notes-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('已開始下載備份')};
+$('importBtn').onclick=()=>$('importFile').click();
+$('importFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{if(f.size>5000000)throw Error('檔案過大');let x=migrate(JSON.parse(await f.text()));if(!valid(x))throw Error('格式不正確');if(confirm('匯入將取代此瀏覽器的現有行程。確定繼續？')){data=x;active='';tab='days';save();render();toast('匯入成功')}}catch(err){toast('匯入失敗：'+err.message)}finally{e.target.value=''}};
+$('ticketFile').onchange=async e=>{let input=e.target,f=input.files[0],x=data.tickets.find(t=>t.id===input.dataset.id);try{if(!f||!x)return;if(!['application/pdf','image/png','image/jpeg','image/webp'].includes(f.type))throw Error('只支援 PDF、PNG、JPEG、WEBP');if(f.size>1048576)throw Error('附件大於 1 MB');let total=data.tickets.filter(t=>t.id!==x.id).reduce((n,t)=>n+num(t.attachment?.size),0);if(total+f.size>2097152)throw Error('附件合計已超過 2 MB');let encoded=await new Promise((resolve,reject)=>{let reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=()=>reject(Error('無法讀取檔案'));reader.readAsDataURL(f)});let previous=x.attachment;x.attachment={name:f.name,size:f.size,data:encoded};try{localStorage.setItem(KEY,JSON.stringify(data))}catch(err){x.attachment=previous;throw Error('瀏覽器容量不足，請先移除其他附件')}save();render();toast('機票附件已儲存')}catch(err){toast(err.message)}finally{input.value=''}};
+render();
+</script></body></html>
